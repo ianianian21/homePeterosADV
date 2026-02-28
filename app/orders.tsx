@@ -7,13 +7,16 @@ const stands = [
   { id: '1', name: 'Star Platinum' },
   { id: '2', name: 'The World' },
   { id: '3', name: 'Crazy Diamond' },
-  { id: '4', name: 'Killer Queen' }
+  { id: '4', name: 'Killer Queen' },
+  { id: '5', name: 'Hierophant Green' },
+  { id: '6', name: 'Weather Report' },
+  { id: '7', name: 'The Fool' }
 ];
 const [modalVisible, setModalVisible] = useState(false);
 
   return (
     <ScrollView>
-      <View>
+      <View style={{marginBottom: 50, backgroundColor: 'lightgrey', height: '100%'}}>
         <Text style={styles.title}> 
             Orders Screen! 
         </Text>
@@ -24,7 +27,7 @@ const [modalVisible, setModalVisible] = useState(false);
           data={stands}
           keyExtractor={(item) => item.id}
           renderItem={({ item }) => (
-            <TouchableOpacity style={{ marginBottom: 10 }}>
+            <TouchableOpacity style={{ marginBottom: 10, marginVertical: 30 }}>
             <Text style={styles.card}>{item.name}</Text>
             </TouchableOpacity>
           )}
@@ -39,7 +42,7 @@ const [modalVisible, setModalVisible] = useState(false);
 >
   <View style={{ flex: 1, justifyContent: 'center', alignItems: 'center', backgroundColor: 'rgba(153, 3, 3, 0.84)' }}>
     
-    <Text style={{ fontSize: 20, marginBottom: 20, fontWeight: 'bold' }}>
+    <Text style={{ fontSize: 20, marginBottom: 10, fontWeight: 'bold' }}>
       This is a modal
     </Text>
 
@@ -91,6 +94,7 @@ const styles = StyleSheet.create({
         flex: 1,
         alignItems: 'center',
         justifyContent: 'center',
+        paddingVertical: 10,
     },
     txt: {
         fontSize: 16,

@@ -22,8 +22,9 @@ const styles = StyleSheet.create({
     padding: 10,
     backgroundColor: "#f0f0f0",
     borderRadius: 8,
-    margin: 10,
-    width: "90%",},
+    margin: 50,
+    width: "90%",
+    },
   input: {
     height: 40,
     borderColor: "#ccc",
